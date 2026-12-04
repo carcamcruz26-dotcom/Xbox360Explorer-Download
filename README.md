@@ -6,8 +6,7 @@
 
 ## 📥 Descarga Oficial (Windows 64-bit)
 
-👉 👉 **[DESCARGAR XBOX 360 EXPLORER PRO v7.1 (.EXE)](../../releases/latest)**
-
+👉 **[DESCARGAR XBOX 360 EXPLORER PRO v7.1 (.EXE)](../../releases/latest)**
 
 *(Ejecutable portátil compilado a código nativo — No requiere instalar Python ni librerías adicionales).*
 
@@ -31,12 +30,16 @@
 
 ---
 
-## 🔑 Activación de Licencia (AuroraLab PRO)
+## 🔑 ¿Cómo comprar y activar tu licencia?
 
 1. Descarga y ejecuta **`Xbox360Explorer_Pro.exe`** (Windows solicitará permisos de Administrador para acceder a los discos físicos).
 2. Haz clic en **COPIAR ID** para copiar tu **Código de Equipo (`X3-XXXX-XXXX`)**.
-3. Envía tu código al vendedor tras realizar tu compra para recibir tu **Clave de Activación (`PRO-XXXX-XXXX-XXXX`)**.
-4. Pega la clave y presiona **⚡ ACTIVAR SOFTWARE** para desbloquear el programa de forma permanente en tu PC.
+3. Realiza el pago de **$10 USD** mediante PayPal:
+   * 💳 **PayPal**: `paypal.me/VectoLandMx`
+4. Envía tu **Código de Equipo (`X3-XXXX-XXXX`)** junto con tu comprobante de pago por cualquiera de estos medios:
+   * 💬 **WhatsApp**: `+52 56 2722 6848`
+   * 📧 **Correo**: `carcamcruz26@gmail.com`
+5. Recibirás tu **Clave de Activación (`PRO-XXXX-XXXX-XXXX`)** para desbloquear el programa de forma permanente en tu PC.
 
 ---
 
