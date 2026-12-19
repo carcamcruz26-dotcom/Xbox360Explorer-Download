@@ -1,4 +1,4 @@
-# 🎮 Xbox 360 Explorer Pro — FATX Cyber-Core (v7.1)
+# 🎮 Xbox 360 Explorer Pro — FATX Cyber-Core (V.1.0.0)
 
 **Xbox 360 Explorer Pro** es una herramienta nativa para Windows de bajo nivel diseñada para explorar, extraer e inyectar juegos, carpetas, perfiles y DLCs directamente en discos duros internos (**Retail / RGH**) y memorias USB formateadas para **Xbox 360** (sistema de archivos **FATX / XTAF**).
 
