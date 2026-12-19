@@ -6,7 +6,7 @@
 
 ## 📥 Descarga Oficial (Windows 64-bit)
 
-👉 **[DESCARGAR XBOX 360 EXPLORER PRO v7.1 (.EXE)](../../releases/latest)**
+👉 **[DESCARGAR XBOX 360 EXPLORER PRO v1.0.0 (.EXE)](../../releases/latest)**
 
 *(Ejecutable portátil compilado a código nativo — No requiere instalar Python ni librerías adicionales).*
 
